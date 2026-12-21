@@ -2,13 +2,19 @@
 
 Guided assistant that builds a work profile and produces an AI adoption report.
 
+**[Open the live demo](https://ghostland-dev.github.io/ai-flow-guide/)**
+
+![Screenshot of AI Flow Guide](docs/screenshot.png)
+
+This is a front-end prototype: the names, figures and offers on its pages are sample data.
+
 ## Features
 
 - Profile builder
 - Work-context questionnaire
 - Generated report and implementation guide
 
-## Tech Stack
+## Tech stack
 
 - Vite
 - React
@@ -19,7 +25,7 @@ Guided assistant that builds a work profile and produces an AI adoption report.
 - React Router
 - Framer Motion
 
-## Getting Started
+## Getting started
 
 ```bash
 git clone https://github.com/ghostland-dev/ai-flow-guide.git
@@ -34,15 +40,10 @@ Other scripts:
 - `npm run lint`: eslint .
 - `npm run preview`: vite preview
 
-## Deploy
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fghostland-dev%2Fai-flow-guide)
-
-Click the button to deploy your own copy on Vercel in one step.
-
 ## Author
 
-**Ismail.M**, Software Engineer & DevOps
+**Ismail Mouyahada**, software and DevOps engineer
 
-- GitHub: [@ghostland-dev](https://github.com/ghostland-dev)
-- Website: [ismail-mouyahada.com](https://www.ismail-mouyahada.com)
+- [GitHub](https://github.com/ghostland-dev)
+- [LinkedIn](https://www.linkedin.com/in/ismail-mouyahada/)
+- [Website](https://www.ismail-mouyahada.com)

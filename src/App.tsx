@@ -23,7 +23,7 @@ const App = () => (
       <Toaster />
       <Sonner />
       <UserDataProvider>
-        <BrowserRouter>
+        <BrowserRouter basename={import.meta.env.BASE_URL}>
           <AnimatePresence mode="wait">
             <Routes>
               <Route path="/" element={<Index />} />

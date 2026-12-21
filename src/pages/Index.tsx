@@ -9,8 +9,6 @@ import { useUserData } from '@/context/UserDataContext';
 import { Bot, Zap, ArrowRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 
-const morningsideLogoUrl = "/lovable-uploads/14dbe0ac-9cc9-482d-a71f-707e0d7deebf.png";
-
 const Index = () => {
   const { userData, setApiKey, setCurrentStep } = useUserData();
   const [apiKey, setApiKeyLocal] = useState(userData.apiKey || '');
@@ -51,7 +49,6 @@ const Index = () => {
       totalSteps={5}
       showBackButton={false}
       showNextButton={false}
-      logoUrl={morningsideLogoUrl}
     >
       <div className="flex flex-col items-center max-w-xl mx-auto">
         <div className="flex justify-center space-x-10 mb-12 w-full">
